@@ -1,6 +1,6 @@
 # Get source code
 ```
-git clone https://github.com/Rodyhin/MarketFinance.git
+git clone https://github.com/mkfio/mkfio.git
 ```
 
 # Build
@@ -232,7 +232,7 @@ There two manners to install MarketFinance source code on Windows 10.
 
 #### Windows Build
 ```shell
-git clone https://github.com/Rodyhin/MarketFinance.git
+git clone https://github.com/mkfio/mkfio.git
 
 cd MarketFinance
 mkdir build
@@ -287,7 +287,7 @@ vcpkg.exe install readline-win32:x64-windows
 If no `python.exe` in $PATH, type `python.exe` in PowerShell to install python from Microsoft Store.
 
 #### Clone source code of MarketFinance
-In vs2019, clone MarketFinance source code `https://github.com/Rodyhin/MarketFinance.git`
+In vs2019, clone MarketFinance source code `https://github.com/mkfio/mkfio.git`
 
 #### Install MarketFinance
 There are two ways to install MarketFinance.
