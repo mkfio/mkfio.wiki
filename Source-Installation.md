@@ -204,7 +204,7 @@ cd mkfio
 mkf -help
 ```
 ## Windows 10
-There two manners to install MarketFinance source code on Windows 10.
+There two manners to install mkfio source code on Windows 10.
  - [Cygwin](#cygwin)
  - [Visual Studio 2019](#visual-studio-2019)
 
@@ -286,17 +286,17 @@ vcpkg.exe install readline-win32:x64-windows
 #### Install python
 If no `python.exe` in $PATH, type `python.exe` in PowerShell to install python from Microsoft Store.
 
-#### Clone source code of MarketFinance
-In vs2019, clone MarketFinance source code `https://github.com/mkfio/mkfio.git`
+#### Clone source code of mkfio
+In vs2019, clone mkfio source code `https://github.com/mkfio/mkfio.git`
 
-#### Install MarketFinance
-There are two ways to install MarketFinance.
+#### Install mkfio
+There are two ways to install mkfio.
  - Install by command-line
  - Install in Visual Studio
 
 ##### Install by command-line
  - Open `x64 Native Tools Command Prompt for VS 2019`
- - Go to the MarketFinance folder.
+ - Go to the mkfio folder.
  - Run `INSTALL.bat`
  - If no error, run `build\bin\mkf.exe -help`
 
@@ -305,5 +305,5 @@ There are two ways to install MarketFinance.
  - `Project` - `Generate Cache for mkfio`
  - `Build` - `Build all`
  - If no error, run `out\build\x64-Debug\src\bigbang\mkf.exe -help`
- - If generate with release mode, `Project` - `Cmake Setting for MarketFinance` - Add a x64-Release mode
+ - If generate with release mode, `Project` - `Cmake Setting for mkfio` - Add a x64-Release mode
 
