@@ -45,7 +45,7 @@ sudo apt install -y cmake libssl1.0-dev libprotobuf-dev protobuf-compiler
 
 ### Ubuntu Build
 ```shell
-cd MarketFinance
+cd mkfio
 ./INSTALL.sh
 mkf -help
 ```
@@ -85,7 +85,7 @@ sudo ./b2 install
 
 ### CentOS Build
 ```shell
-cd MarketFinance
+cd mkfio
 ./INSTALL.sh
 mkf -help
 ```
@@ -133,7 +133,7 @@ mkf -help
 
 ### CentOS Build
 ```shell
-cd MarketFinance
+cd mkfio
 ./INSTALL.sh
 mkf -help
 ```
@@ -199,7 +199,7 @@ brew install cmake pkg-config openssl boost libsodium readline protobuf ncurses
 
 ### MacOSX Build
 ```shell
-cd MarketFinance
+cd mkfio
 ./INSTALL.sh
 mkf -help
 ```
@@ -234,7 +234,7 @@ There two manners to install MarketFinance source code on Windows 10.
 ```shell
 git clone https://github.com/mkfio/mkfio.git
 
-cd MarketFinance
+cd mkfio
 mkdir build
 cd build
 cmake ..
@@ -301,8 +301,8 @@ There are two ways to install MarketFinance.
  - If no error, run `build\bin\mkf.exe -help`
 
 ##### Install in Visual Studio
- - Open MarketFinance folder in Visual Studio
- - `Project` - `Generate Cache for MarketFinance`
+ - Open mkfio folder in Visual Studio
+ - `Project` - `Generate Cache for mkfio`
  - `Build` - `Build all`
  - If no error, run `out\build\x64-Debug\src\bigbang\mkf.exe -help`
  - If generate with release mode, `Project` - `Cmake Setting for MarketFinance` - Add a x64-Release mode
